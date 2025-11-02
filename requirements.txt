@@ -1,0 +1,4 @@
+openai
+discord
+discord.py
+python-dotenv
